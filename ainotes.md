@@ -44,6 +44,7 @@ This file is the **root**, and the only file you always read in full.
 | Recall / learn C concepts (switch, loops, `realloc`, `static`) | `notes/50-concepts-c.md` |
 | Decide what to do next | `notes/60-open-items.md` |
 | Understand *why* something was decided (history, may be stale) | `notes/90-log.md` |
+| Resume from a full dated snapshot | `ai_notes/README.md` |
 
 **Most sessions:** start with `notes/60-open-items.md`, then the one topic file it points at.
 

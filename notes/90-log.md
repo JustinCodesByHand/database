@@ -979,3 +979,12 @@ No rule stubs were written: `-Werror=unused-function` rejects both unused defini
 declared-but-undefined statics, so rules arrive one at a time with their tests. `make fmt`,
 `make build/tests`, `make all` clean: **54 tests, 0 failed**, ASan/UBSan clean. Recorded in
 `notes/44`, routed in `ainotes.md`, updated `todo` and `notes/60`.
+
+### 2026-11-30 — full context dump created
+
+Learner asked to dump all current context into an `ai_notes` directory. No such directory existed;
+the repo map is `ainotes.md` + `notes/`. Created `ai_notes/README.md` as a dated, single-file
+resume snapshot: build/test commands, teaching-harness state, current learner edge, Chapter 2
+contract and invariants, Chapter 3 skeleton design and decisions, test inventory, open bugs,
+repo map, compressed session history, and non-regression list. Linked it from `ainotes.md`'s
+routing table. Snapshot: branch `main`, HEAD `0854e76`, 54 tests, 0 failed, clean tree.
